@@ -1,5 +1,5 @@
 {
-    "version": "0.15.0",
+    "version": "0.16.0",
     "description": "Windows Llama App Companion — llama.cpp tray app for Windows",
     "homepage": "https://github.com/ggml-org/Llama-Windows",
     "license": "MIT",
@@ -30,12 +30,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ggml-org/Llama-Windows/releases/download/v0.15.0/LlamaApp_0.15.0.0_x64.msix#/dl.zip",
-            "hash": "8d72d785afbf91a39d542f546db38d2c867e6b5366ca4a05491e5ef4d71f14fb"
+            "url": "https://github.com/ggml-org/Llama-Windows/releases/download/v0.16.0/LlamaApp_0.16.0.0_x64.msix#/dl.zip",
+            "hash": "6b68e841015ecbe08a8739d0be2838018389e114d90bccfaf2d6f1a6a35d1839"
         },
         "arm64": {
-            "url": "https://github.com/ggml-org/Llama-Windows/releases/download/v0.15.0/LlamaApp_0.15.0.0_ARM64.msix#/dl.zip",
-            "hash": "75ffdc1ab38ea715cc76bec0b3c64df0c8f7ce0b2ae0fdecd4d4061c898d89db"
+            "url": "https://github.com/ggml-org/Llama-Windows/releases/download/v0.16.0/LlamaApp_0.16.0.0_ARM64.msix#/dl.zip",
+            "hash": "6926a0ea5d7f1cfdc4d2bb37d941288ce03af01e0f0a2757d8f5eea59c00b63e"
         }
     },
     "bin": "LlamaApp.exe",
